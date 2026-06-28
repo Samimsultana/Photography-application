@@ -1,0 +1,242 @@
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+body{
+  background:linear-gradient(to right, #efefef 50%, #b6d6cc 50%);
+}
+/* GALLERY NAVBAR */
+.contact-nav{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  padding:20px 60px;
+  background: #8b4e4e;
+}
+
+.contact-nav .logo{
+  font-size:22px;
+  font-weight:600;
+  color:#1fe5ba;
+}
+
+.contact-nav ul{
+  list-style:none;
+  display:flex;
+}
+
+.contact-nav ul li{
+  margin-left:25px;
+}
+
+.contact-nav ul li a{
+  text-decoration:none;
+  color:#1fe5ba;
+  font-weight:500;
+}
+
+.contact-nav.active{
+  border-bottom:2px solid #1fe5ba;
+}
+
+/* Wrapper */
+.contact-wrapper{
+  min-height:100vh;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+}
+
+/* Card */
+.contact-card{
+  width:900px;
+  height:420px;
+  display:flex;
+  background:#fff;
+  box-shadow:0 15px 40px rgba(0,0,0,0.2);
+}
+
+/* Left panel */
+.contact-left{
+  width:50%;
+  background:#235748;
+  color:#fff;
+  padding:60px 40px;
+  position:relative;
+  display:flex;
+  flex-direction:column;
+  justify-content:center;
+}
+
+.contact-left h2{
+  font-weight:300;
+  font-size:26px;
+}
+
+.contact-left h1{
+  font-size:36px;
+  margin-top:10px;
+}
+
+/* Arrow notch */
+.contact-left::after{
+  content:'';
+  position:absolute;
+  right:-20px;
+  top:50%;
+  transform:translateY(-50%);
+  border-top:20px solid transparent;
+  border-bottom:20px solid transparent;
+  border-left:20px solid #235748;
+}
+
+/* Right panel */
+.contact-right{
+  width:50%;
+  padding:50px;
+}
+
+.contact-right form{
+  display:flex;
+  flex-direction:column;
+}
+
+.contact-right label{
+  font-size:14px;
+  margin-bottom:6px;
+}
+
+.contact-right input,
+.contact-right textarea{
+  padding:10px;
+  border:1px solid #000;
+  border-radius:6px;
+  margin-bottom:18px;
+  outline:none;
+}
+
+/* Button */
+.contact-right button{
+  width:120px;
+  padding:10px;
+  background:#222;
+  color:#fff;
+  border:none;
+  cursor:pointer;
+}
+
+.contact-right button:hover{
+  background:#000;
+}
+
+/* Responsive */
+@media(max-width:768px){
+  .contact-card{
+    flex-direction:column;
+    height:auto;
+  }
+
+  .contact-left,
+  .contact-right{
+    width:100%;
+  }
+
+  .contact-left::after{
+    display:none;
+  }
+}
+.contact-card{
+  width:900px;
+  height:420px;
+  display:flex;
+  background:#fff;
+  box-shadow:0 15px 40px rgba(0,0,0,0.2);
+  animation: cardFade 1s ease forwards;
+  opacity:0;
+  transform: translateY(40px);
+}
+
+@keyframes cardFade{
+  to{
+    opacity:1;
+    transform: translateY(0);
+  }
+}
+.contact-left{
+  animation: slideLeft 1s ease forwards;
+  transform: translateX(-60px);
+  opacity:0;
+}
+
+@keyframes slideLeft{
+  to{
+    transform: translateX(0);
+    opacity:1;
+  }
+}
+.contact-right{
+  animation: slideRight 1s ease forwards;
+  transform: translateX(60px);
+  opacity:0;
+}
+
+@keyframes slideRight{
+  to{
+    transform: translateX(0);
+    opacity:1;
+  }
+}
+.contact-right input,
+.contact-right textarea{
+  padding:12px;
+  border:1px solid #ccc;
+  border-radius:6px;
+  margin-bottom:18px;
+  outline:none;
+  transition:0.3s ease;
+}
+
+.contact-right input:focus,
+.contact-right textarea:focus{
+  border-color:#1fe5ba;
+  box-shadow:0 0 8px rgba(31,229,186,0.4);
+  transform:scale(1.02);
+}
+.contact-right button{
+  width:140px;
+  padding:12px;
+  background:#222;
+  color:#fff;
+  border:none;
+  cursor:pointer;
+  border-radius:25px;
+  transition:0.3s ease;
+  position:relative;
+  overflow:hidden;
+}
+
+.contact-right button:hover{
+  background:#1fe5ba;
+  color:#000;
+  transform:translateY(-3px);
+  box-shadow:0 8px 20px rgba(31,229,186,0.5);
+}
+.contact-wrapper{
+  min-height:100vh;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  background: linear-gradient(-45deg, #1f4037, #99f2c8, #235748, #2c5364);
+  background-size:400% 400%;
+  animation: gradientMove 12s ease infinite;
+}
+
+@keyframes gradientMove{
+  0%{background-position:0% 50%;}
+  50%{background-position:100% 50%;}
+  100%{background-position:0% 50%;}
+}
+

@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Booking | Photography Studio</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body class="booking-body">
+
+<!-- NAVBAR -->
+<nav class="booking-nav">
+  <div class="logo">LensCraft</div>
+  <ul>
+    <li><a href="index.html">Home</a></li>
+    <li><a href="about.html">About</a></li>
+    <li><a href="services.html">Services</a></li>
+    <li><a class="active" href="booking.html">Booking</a></li>
+    <li><a href="contact.html">Contact</a></li>
+  </ul>
+</nav>
+
+
+<!-- INFO SECTION -->
+<section class="booking">
+  <h2>Book Your Session</h2>
+
+  <form action="booking_process.php" method="POST">
+
+    <input type="text" name="name" placeholder="Your Name" required>
+
+    <input type="email" name="email" placeholder="Your Email" required>
+
+    <input type="text" name="phone" placeholder="Phone Number" required>
+
+    <input type="date" name="event_date" required>
+
+    <select name="package" required>
+        <option value="">Select Package</option>
+        <option value="Basic">Basic</option>
+        <option value="Premium">Premium</option>
+        <option value="Wedding">Wedding</option>
+    </select>
+
+    <textarea name="message" placeholder="Additional Details"></textarea>
+
+    <button type="submit">Book Now</button>
+
+  </form>
+</section>
+
+</body>
+</html>
